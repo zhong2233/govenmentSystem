@@ -1,4 +1,4 @@
-const { app, BrowserWindow } = require('electron');
+const { app, BrowserWindow, Menu } = require('electron');
 const path = require('path');
 const createWindow = () => {
     const win = new BrowserWindow({
@@ -13,6 +13,7 @@ const createWindow = () => {
 }
 
 app.whenReady().then(() => {
+    Menu.setApplicationMenu(null)
     createWindow()
     app.on('activate', () => {
         if (BrowserWindow.getAllWindows().length === 0)
