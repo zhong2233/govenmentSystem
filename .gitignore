@@ -12,6 +12,13 @@ dist
 dist-ssr
 *.local
 
+# Local env files (do not commit secrets)
+.env.development
+.env.production
+
+# Cursor workspace metadata
+.cursor/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

@@ -13,6 +13,12 @@
   </nav>
 </template>
 
+<script lang="ts">
+export default {
+  name: 'TabBar',
+}
+</script>
+
 <script setup lang="ts">
 const tabs = [
   { path: '/home', label: '首页', icon: '🏠' },
